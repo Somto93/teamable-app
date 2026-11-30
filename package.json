@@ -5,9 +5,12 @@
     "vue": "3.5.27",
     "core-js": "3.48.0",
     "@vue/compiler-sfc": "3.5.27",
-    "@vue/cli-service": "5.0.9"
+    "@vue/cli-service": "5.0.9",
+    "express": "5.2.1"
   },
   "scripts": {
-    "serve": "vue-cli-service serve"
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "start": "node server.js"
   }
 }
