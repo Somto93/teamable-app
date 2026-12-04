@@ -3,8 +3,10 @@ const app = express()
 const bodyParser = require('body-parser')
 const { MongoClient } = require('mongodb')
 const { isInvalidEmail, isEmptyPayload } = require('./validator')
+const { DB_USER, DB_PASS, DEV } = process.env
+const dbAddress = '127.0.0.1:27017'
 
-const url = 'mongodb://localhost:27017'
+const url = DEV ? `mongodb:// ${dbAddress}` : `mongodb://${DB_USER}:${DB_PASS}@${dbAddress}?authSource=company_db`
 const client = new MongoClient(url)
 const dbName = 'company_db'
 const collName = 'employees'

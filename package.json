@@ -1,15 +1,17 @@
 {
   "name": "teamable",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {
-    "vue": "3.5.27",
-    "core-js": "3.48.0",
-    "@vue/compiler-sfc": "3.5.27",
-    "@vue/cli-service": "5.0.9",
-    "express": "5.2.1",
-    "mongodb": "7.0.0",
-    "jest": "30.2.0",
-    "supertest": "7.2.2"
+    "vue": "^3.5.27",
+    "core-js": "^3.48.0",
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0"
+  },
+  "devDependencies": {
+    "@vue/compiler-sfc": "^3.5.27",
+    "@vue/cli-service": "^5.0.9",
+    "jest": "^30.2.0",
+    "supertest": "^7.2.2"
   },
   "scripts": {
     "serve": "vue-cli-service serve",
